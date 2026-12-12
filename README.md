@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3531-count-covered-buildings](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3531-count-covered-buildings) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |
@@ -27,12 +28,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
 | ------- |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [3531-count-covered-buildings](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3531-count-covered-buildings) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -72,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Prefix Sum
 |  |
