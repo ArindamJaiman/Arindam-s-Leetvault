@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2295-replace-elements-in-an-array](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2301-match-substring-after-replacement) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
@@ -72,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/0005-longest-palindromic-substring) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## Math
 |  |
@@ -98,4 +100,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2295-replace-elements-in-an-array) |
+## Matrix
+|  |
+| ------- |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2088-count-fertile-pyramids-in-a-land) |
 <!---LeetCode Topics End-->
