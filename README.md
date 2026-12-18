@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2301-match-substring-after-replacement) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3531-count-covered-buildings](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3531-count-covered-buildings) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -80,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/0005-longest-palindromic-substring) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Math
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Binary Search
 |  |
@@ -112,4 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1992-find-all-groups-of-farmland](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
