@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [1992-find-all-groups-of-farmland](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2104-sum-of-subarray-ranges](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2104-sum-of-subarray-ranges) |
 | [2295-replace-elements-in-an-array](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2301-match-substring-after-replacement) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
@@ -122,4 +123,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
