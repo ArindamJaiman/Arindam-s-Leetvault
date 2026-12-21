@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1844-replace-all-digits-with-characters](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2301-match-substring-after-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2301-match-substring-after-replacement) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3983-subsequence-after-one-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3983-subsequence-after-one-replacement) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/0005-longest-palindromic-substring) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3534-path-existence-queries-in-a-graph-ii) |
