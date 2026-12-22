@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2301-match-substring-after-replacement) |
 | [3020-find-the-maximum-number-of-elements-in-subset](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3020-find-the-maximum-number-of-elements-in-subset) |
 | [3531-count-covered-buildings](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3531-count-covered-buildings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Enumeration
 |  |
 | ------- |
@@ -36,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Sorting
 |  |
@@ -43,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1846-maximum-element-after-decreasing-and-rearranging](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1846-maximum-element-after-decreasing-and-rearranging) |
 | [3531-count-covered-buildings](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3531-count-covered-buildings) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3534-path-existence-queries-in-a-graph-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## String
 |  |
@@ -53,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2301-match-substring-after-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2301-match-substring-after-replacement) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3983-subsequence-after-one-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3983-subsequence-after-one-replacement) |
 ## Depth-First Search
@@ -133,4 +137,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2104-sum-of-subarray-ranges) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
