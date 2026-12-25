@@ -64,11 +64,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/0672-bulb-switcher-ii) |
 | [1992-find-all-groups-of-farmland](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 ## Union-Find
@@ -101,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/0319-bulb-switcher) |
+| [0672-bulb-switcher-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/0672-bulb-switcher-ii) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 ## Prefix Sum
@@ -115,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/0672-bulb-switcher-ii) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ArindamJaiman/Arindam-s-Leetvault/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 ## String Matching
 |  |
